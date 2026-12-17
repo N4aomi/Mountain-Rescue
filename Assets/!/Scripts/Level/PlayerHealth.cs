@@ -1,3 +1,4 @@
+using System;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 
@@ -14,6 +15,9 @@ public class PlayerHealth : MonoBehaviour
     public PauseMenu pauseMenu;
 
     public bool IsDead { get; private set; }
+
+    /// <summary>Raised after the player took damage (used for audio).</summary>
+    public event Action<float> Damaged;
 
     private void Start()
     {
@@ -43,6 +47,8 @@ public class PlayerHealth : MonoBehaviour
 
         if (currentHealth <= 0f)
             Die();
+
+        Damaged?.Invoke(amount);
     }
 
     private void Die()

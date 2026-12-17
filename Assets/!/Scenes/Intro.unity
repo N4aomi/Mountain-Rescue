@@ -2534,8 +2534,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 115035939}
   serializedVersion: 2
-  m_LocalRotation: {x: 0.042674858, y: -0.7762607, z: 0.05285565, w: 0.62674123}
-  m_LocalPosition: {x: -498.55334, y: 7.5, z: -4556.859}
+  m_LocalRotation: {x: 0.0077839596, y: -0.5576191, z: 0.0052292217, w: 0.83004403}
+  m_LocalPosition: {x: 802.39966, y: 82, z: -4495.3022}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -3059,7 +3059,7 @@ Transform:
   m_GameObject: {fileID: 193370181}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0.7011237, z: -0, w: 0.7130397}
-  m_LocalPosition: {x: -338.57962, y: 12.20757, z: -4039.369}
+  m_LocalPosition: {x: -533.92, y: 7, z: -4555.35}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -3083,7 +3083,7 @@ MonoBehaviour:
     AngularDampingMode: 0
     RotationDamping: {x: 1, y: 1, z: 1}
     QuaternionDamping: 1
-  FollowOffset: {x: 2.38, y: 7, z: 3.5}
+  FollowOffset: {x: 2.38, y: 7, z: 4.75}
 --- !u!95 &193370185
 Animator:
   serializedVersion: 7
@@ -8705,7 +8705,7 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 347365985}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: -0.59983844, z: 0, w: 0.8001212}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0.00002682209}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
@@ -21550,7 +21550,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Unity.Cinemachine::Unity.Cinemachine.CinemachineBasicMultiChannelPerlin
   NoiseProfile: {fileID: 11400000, guid: b241f91b9ccf8ff489abf204b30d3112, type: 2}
   PivotOffset: {x: 0, y: 0, z: 0}
-  AmplitudeGain: 2.5
+  AmplitudeGain: 1
   FrequencyGain: 1
   m_NoiseOffsets: {x: -490.3141, y: -780.8092, z: 78.659424}
 --- !u!114 &962572986
@@ -21577,7 +21577,7 @@ MonoBehaviour:
     LookAtTarget: {fileID: 0}
     CustomLookAtTarget: 0
   Lens:
-    FieldOfView: 70
+    FieldOfView: 50
     OrthographicSize: 5
     NearClipPlane: 0.3
     FarClipPlane: 1700
@@ -25281,8 +25281,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1141262589}
   serializedVersion: 2
-  m_LocalRotation: {x: 0.033439107, y: -0.7905791, z: 0.04334467, w: 0.60990804}
-  m_LocalPosition: {x: -421.06415, y: 12.382698, z: -3986.3774}
+  m_LocalRotation: {x: 0.036888912, y: -0.80962616, z: 0.051180635, w: 0.5835455}
+  m_LocalPosition: {x: -491.24, y: 10, z: -4556.6}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -27931,8 +27931,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1295839806}
   serializedVersion: 2
-  m_LocalRotation: {x: 0.000021174088, y: 0.9995336, z: -0.030531747, w: 0.00069318706}
-  m_LocalPosition: {x: -364.85352, y: 11.052097, z: -3971.073}
+  m_LocalRotation: {x: -0.003464278, y: 0.993025, z: -0.030197894, w: -0.11391903}
+  m_LocalPosition: {x: -525.64, y: 5, z: -4561.3}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -44913,7 +44913,7 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2106872785}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: -0.5944248, z: 0, w: 0.8041512}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0.00002682209}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
@@ -57518,7 +57518,7 @@ Animator:
   m_LinearVelocityBlending: 0
   m_StabilizeFeet: 0
   m_AnimatePhysics: 0
-  m_WarningMessage: "\nBinding warning: Some generic clip(s) animate transforms that are already bound by a Humanoid avatar. These transforms can only be changed by Humanoid clips.\n\tTransform 'RightHandMiddle2'\n\tTransform 'LeftHandRing2'\n\tTransform 'Spine1'\n\tTransform 'RightHandPinky2'\n\tTransform 'Neck'\n\tTransform 'LeftHandThumb1'\n\tTransform 'RightHandThumb3'\n\tTransform 'RightForeArm'\n\tTransform 'LeftLeg'\n\tTransform 'RightHandThumb1'\n\tand more ..."
+  m_WarningMessage: 
   m_HasTransformHierarchy: 1
   m_AllowConstantClipSamplingOptimization: 1
   m_KeepAnimatorStateOnDisable: 0
@@ -57572,7 +57572,7 @@ Animator:
   m_LinearVelocityBlending: 0
   m_StabilizeFeet: 0
   m_AnimatePhysics: 0
-  m_WarningMessage: "\nBinding warning: Some generic clip(s) animate transforms that are already bound by a Humanoid avatar. These transforms can only be changed by Humanoid clips.\n\tTransform 'RightHandMiddle2'\n\tTransform 'LeftHandRing2'\n\tTransform 'Spine1'\n\tTransform 'RightHandPinky2'\n\tTransform 'Neck'\n\tTransform 'LeftHandThumb1'\n\tTransform 'RightHandThumb3'\n\tTransform 'RightForeArm'\n\tTransform 'LeftLeg'\n\tTransform 'RightHandThumb1'\n\tand more ..."
+  m_WarningMessage: 
   m_HasTransformHierarchy: 1
   m_AllowConstantClipSamplingOptimization: 1
   m_KeepAnimatorStateOnDisable: 0
@@ -58407,7 +58407,7 @@ Animator:
   m_LinearVelocityBlending: 0
   m_StabilizeFeet: 0
   m_AnimatePhysics: 0
-  m_WarningMessage: "\nBinding warning: Some generic clip(s) animate transforms that are already bound by a Humanoid avatar. These transforms can only be changed by Humanoid clips.\n\tTransform 'Spine1'\n\tTransform 'Neck'\n\tTransform 'RightForeArm'\n\tTransform 'LeftLeg'\n\tTransform 'RightHandIndex3'\n\tTransform 'RightHandIndex1'\n\tTransform 'LeftArm'\n\tTransform 'RightShoulder'\n\tTransform 'LeftShoulder'\n\tTransform 'RightArm'\n\tand more ..."
+  m_WarningMessage: 
   m_HasTransformHierarchy: 1
   m_AllowConstantClipSamplingOptimization: 1
   m_KeepAnimatorStateOnDisable: 0

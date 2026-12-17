@@ -1,3 +1,4 @@
+using System;
 using UnityEngine;
 using UnityEngine.AI;
 
@@ -57,6 +58,12 @@ public class BoarAI : MonoBehaviour
 
     private BoarState state;
     private bool chasingPlayer;
+
+    /// <summary>True while the boar is chasing the player (used for audio).</summary>
+    public bool IsChasing => chasingPlayer;
+
+    /// <summary>Raised every time the boar starts an attack (used for audio).</summary>
+    public event Action AttackStarted;
 
     private float idleTimer;
     private float attackTimer;
@@ -272,7 +279,7 @@ public class BoarAI : MonoBehaviour
         {
             Vector3 randomPoint =
                 patrolCenter +
-                Random.insideUnitSphere * patrolRadius;
+                UnityEngine.Random.insideUnitSphere * patrolRadius;
 
             if (NavMesh.SamplePosition(
                 randomPoint,
@@ -305,7 +312,7 @@ public class BoarAI : MonoBehaviour
         agent.ResetPath();
 
         state = BoarState.Idle;
-        idleTimer = Random.Range(idleMinTime, idleMaxTime);
+        idleTimer = UnityEngine.Random.Range(idleMinTime, idleMaxTime);
     }
 
     void HandleChaseAndAttack()
@@ -379,6 +386,7 @@ public class BoarAI : MonoBehaviour
         nextAttackTime = Time.time + attackCooldown;
 
         animator.SetTrigger("Attack");
+        AttackStarted?.Invoke();
     }
 
     private void ApplyAttackDamage()
